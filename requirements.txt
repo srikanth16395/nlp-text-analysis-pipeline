@@ -1,0 +1,6 @@
+pandas
+nltk
+beautifulsoup4
+requests
+numpy
+openpyxl
